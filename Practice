@@ -1,0 +1,71 @@
+# =========================================
+# Python Daily Practice – Combined Script
+# =========================================
+
+# ---------- Day 1: Variables & Input ----------
+print("\n--- Day 1 ---")
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+print("Hello", name, "You are", age, "years old.")
+
+# ---------- Day 2: Conditions ----------
+print("\n--- Day 2 ---")
+num = int(input("Enter a number: "))
+if num % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+# ---------- Day 3: For Loop ----------
+print("\n--- Day 3 ---")
+for i in range(1, 11):
+    print(i)
+
+# ---------- Day 4: While Loop ----------
+print("\n--- Day 4 ---")
+count = 5
+while count > 0:
+    print("Countdown:", count)
+    count -= 1
+
+# ---------- Day 5: Lists ----------
+print("\n--- Day 5 ---")
+fruits = ["apple", "banana", "mango"]
+for f in fruits:
+    print("Fruit:", f)
+
+# ---------- Day 6: Functions ----------
+print("\n--- Day 6 ---")
+def add(a, b):
+    return a + b
+
+print("5 + 7 =", add(5, 7))
+
+# ---------- Day 7: Dictionary ----------
+print("\n--- Day 7 ---")
+student = {"name": "Asha", "score": 90}
+print("Name:", student["name"])
+print("Score:", student["score"])
+
+# ---------- Day 8: File Handling ----------
+print("\n--- Day 8 ---")
+file = open("notes.txt", "w")
+file.write("Hello, python!")
+file.close()
+print("notes.txt has been written.")
+
+# ---------- Day 9: Classes ----------
+print("\n--- Day 9 ---")
+class Car:
+    def __init__(self, brand):
+        self.brand = brand
+
+c = Car("BMW")
+print("Car brand:", c.brand)
+
+# ---------- Day 10: List Comprehension ----------
+print("\n--- Day 10 ---")
+squares = [x*x for x in range(1, 11)]
+print("Squares:", squares)
+
+print("\nAll tasks completed!")
